@@ -1,3 +1,7 @@
-tol:	tol.fst
-	first < $< | cc -xc -o $@ -
+tol:
+	first < tol.fst > tol.c
+	cc tol.c -o $@ -O
+
+clean: 
+	rm *.o
 	
