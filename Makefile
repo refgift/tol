@@ -3,5 +3,5 @@ tol:
 	cc tol.c -o $@ -O
 
 clean: 
-	rm *.o
+	rm tol
 	

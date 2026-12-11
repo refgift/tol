@@ -20,12 +20,12 @@ BEGIN
  	INTEGER CHARITY; 
 	CHARITY := 85;
 
-	INTEGER REAL;
-	REAL := 52;
-	INTEGER SOFT;
-	SOFT := 50;
-	INTEGER THIS;
-	THIS := 74;
+	INTEGER LIFE;
+	LIFE := 69;
+	INTEGER TITLE;
+	TITLE := 87;
+	INTEGER HONOR;
+	HONOR := 73;
 	
 
 	INTEGER SWITCH;
@@ -57,9 +57,9 @@ S3:	YIELD;
                 CASE := SWITCH % 3 ;
                 APPLY := 0;
                 TIMED OUT ;
-                IF CASE = 0 THEN APPLY := THIS;
-                IF CASE = 1 THEN APPLY := REAL;
-                IF CASE = 2 THEN APPLY := SOFT;
+                IF CASE = 0 THEN APPLY := LIFE;
+                IF CASE = 1 THEN APPLY := TITLE;
+                IF CASE = 2 THEN APPLY := HONOR;
                 TIMED OUT ;
                 APPLY := 0;
                 TIMED OUT ;
